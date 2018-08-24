@@ -1,4 +1,4 @@
-# Tool Overview
+# Tools Overview
 
 | Tool  | Paper | Code | Tutorial |
 |-------|--------|--------|--------|
