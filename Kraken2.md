@@ -1,1 +1,25 @@
-test
+# Prelimiary Results
+
+## Issues with creating custom DB from .fasta files
+
+Creation of custom DB for Kraken2 consists of 3 steps:
+
+1. Install taxonomy (utilizing information from NCBI)
+2. Install reference library (.fasta files from ChallengeRefGenomes.tar.gz in our case)
+3. Build database using `kraken2-build` command
+
+### Problem Encountered
+
+In order to add .fasta files to the database, following requirements from the manual must be met:
+
+> * Sequences must be in a FASTA file (multi-FASTA is allowed)
+> * Each sequence's ID (the string between the > and the first whitespace character on the header line) must contain either an NCBI accession number to allow Kraken 2 to lookup the correct taxa, or an explicit assignment of the taxonomy ID using kraken:taxid.
+
+The headers in the .fasta files from ChallengeRefGenomes.tar.gz look similar to:
+
+`>CR_9_Contig_0`
+
+Attempting to add them without the taxonomy ID using 'kraken2-build --add-to-library CR_9.fasta --db test' throws an error:
+
+`scan_fasta_file.pl: unable to determine taxonomy ID for sequence CR_9.fasta`
+
