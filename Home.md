@@ -9,3 +9,4 @@
 | [PaPrBaG]() | [PaPrBaG-paper](https://www.nature.com/articles/srep39194) | [PaPrBaG-code](https://github.com/crarlus/data4paprbag)||-|Vasanta | |
 | [Phylosift]() | | ||-|Juichang Lu | |
 | Tool_benchmark | [review_paper](https://www.frontiersin.org/articles/10.3389/fmicb.2018.00749/full) | [Not_a_tool]()| [Review_results](https://compare.cbs.dtu.dk/inventory#pipeline)|  |Qinwei|
+| [MetLab](https://github.com/norling/metlab) | [MetLab-paper](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0160334) | [MetLab-code](https://github.com/norling/metlab) | [MetLab-tutorial](https://github.com/norling/metlab/blob/master/INSTALL.md)| |Qinwei|
