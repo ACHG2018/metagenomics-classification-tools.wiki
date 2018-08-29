@@ -10,3 +10,20 @@
 | [Phylosift]() | | ||-|Juichang Lu | |
 | Tool_benchmark | [review_paper](https://www.frontiersin.org/articles/10.3389/fmicb.2018.00749/full) | [Not_a_tool]()| [Review_results](https://compare.cbs.dtu.dk/inventory#pipeline)|  |Qinwei|
 | [MetLab](https://github.com/norling/metlab) | [MetLab-paper](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0160334) | [MetLab-code](https://github.com/norling/metlab) | [MetLab-tutorial](https://github.com/norling/metlab/blob/master/INSTALL.md)| |Qinwei|
+
+## Retrieving NCBI taxonomy IDs
+### Setup
+1. Download pre-formatted DB for nt (nt.*tar.gz) from [NCBI](ftp://ftp.ncbi.nlm.nih.gov/blast/db/).
+2. Download BLAST taxonomy DB from [NCBI](ftp://ftp.ncbi.nlm.nih.gov/blast/db/taxdb.tar.gz).
+3. Extract all tar.gz to a directory.
+4. Set environment variable indicating location of BLAST DB to be used in the BLAST run.
+
+    `export BLASTDB=[path-to-dir]`
+
+### BLAST
+1. The input for `blastn`, `all.fasta`, was created by using `cat` on all of the reference genome for the challenge.
+2. The taxonomy IDs were retrieved by running the following command:
+
+    `blastn -db nt -query all.fasta -max_target_seqs 1 -max_hsps 1 -outfmt "6 qseqid staxid ssciname scomname pident evalue" -out refGenomeTaxMapping.tsv`
+
+Refer to [this link](http://www.metagenomics.wiki/tools/blast/blastn-output-format-6) for details on supported output formats for blastn.
