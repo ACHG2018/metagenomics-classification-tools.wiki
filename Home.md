@@ -8,4 +8,4 @@
 | [MetaPhlAn2](http://huttenhower.sph.harvard.edu/metaphlan2) | [MetaPhlAn-paper](https://www.nature.com/articles/nmeth.2066) | [MetaPhlAn-code](https://bitbucket.org/biobakery/metaphlan2)|[MetaPhlAn-turial](https://bitbucket.org/biobakery/biobakery/wiki/metaphlan2)| - |Juichang Lu |
 | [PaPrBaG]() | [PaPrBaG-paper](https://www.nature.com/articles/srep39194) | [PaPrBaG-code](https://github.com/crarlus/data4paprbag)||-|Vasanta | |
 | [Phylosift]() | | ||-|Juichang Lu | |
-| [Tool_benchmark(not a tool)] | [review_paper](https://www.frontiersin.org/articles/10.3389/fmicb.2018.00749/full) | | [Review_results](https://compare.cbs.dtu.dk/inventory#pipeline)|  |Qinwei|
+| Tool_benchmark | [review_paper](https://www.frontiersin.org/articles/10.3389/fmicb.2018.00749/full) | [Not_a_tool]()| [Review_results](https://compare.cbs.dtu.dk/inventory#pipeline)|  |Qinwei|
