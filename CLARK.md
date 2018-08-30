@@ -52,6 +52,7 @@ The result of the `/classify_metagenome.sh` is a raw file which needs to be furt
    * Further processing can be done to distinguish between different reference files of the same species.
 
 * Or use fake tax id unique for each reference genome.
+   * Is the taxonomy information used during the classification?
 
 ## Performance
 
