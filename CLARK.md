@@ -43,7 +43,7 @@ The result of the `/classify_metagenome.sh` is a raw file which needs to be furt
 
 # Results
 
-* The raw result file test_results.txt as well as abundance estimation file test_abundance.txt is in the folder CLARK_Results.
+* The raw result file [test_results.txt](https://github.com/ACHG2018/metagenomics-classification-tools/blob/master/CLARK/test_results.txt.csv) as well as abundance estimation file [test_abundance.txt](https://github.com/ACHG2018/metagenomics-classification-tools/blob/master/CLARK/test_abundance.txt) are in the folder [CLARK](https://github.com/ACHG2018/metagenomics-classification-tools/tree/master/CLARK).
    * These are the results for the test `hello_world.fasta` files.
 
 * The drawback of this tool is that it assigns reads to taxonomic IDs and does not distinguish between different files in the reference database (with reference for the same species, possibly a different strain). 
