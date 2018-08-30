@@ -1,6 +1,6 @@
 # CLARK
 
-This page contains instructions for installation and run of CLARK. Scroll down to see the [result on the test input](https://github.com/ACHG2018/metagenomics-classification-tools/wiki/CLARK#results).
+This page contains instructions for installation and run of CLARK. Scroll down to see the [result with the test input](https://github.com/ACHG2018/metagenomics-classification-tools/wiki/CLARK#results).
 
 ## Installation
 
@@ -10,7 +10,7 @@ This page contains instructions for installation and run of CLARK. Scroll down t
     ./install.sh
 
 ## Database Preparation
-Create folder for custom database
+Create a folder for custom database
 
 `mkdir -p DIR_DB/Custom`
 
