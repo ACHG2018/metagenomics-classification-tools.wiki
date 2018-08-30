@@ -30,7 +30,7 @@ Create the custom dabase
 
 ## Run 
 
-./classify_metagenome.sh -P Hello_World_R1.fa Hello_World_R2.fa -R test_results.txt --light
+`./classify_metagenome.sh -P Hello_World_R1.fa Hello_World_R2.fa -R test_results.txt --light`
 
 * _-P_ option stands for paired end input
 * _--light_ Is necessary for runs on a local machine, without this option, program fails with an allocation error on machines with insuficcient RAM
