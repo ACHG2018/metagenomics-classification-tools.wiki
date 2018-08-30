@@ -1,4 +1,8 @@
-# Prelimiary Results
+# Results
+
+## Initial Run (TBA)
+
+-- Coming soon --
 
 ## Issues with creating custom DB from .fasta files
 
