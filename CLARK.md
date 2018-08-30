@@ -51,6 +51,8 @@ The result of the `/classify_metagenome.sh` is a raw file which needs to be furt
 * One solution is to run CLARK to classify reads into species
    * Further processing can be done to distinguish between different reference files of the same species.
 
+* Or use fake tax id unique for each reference genome.
+
 ## Performance
 
 * This result is based on the _ARGOS_Reference_Genome_Quantification.xlxs_ result file for the `hello_world.fasta`  test reads.
