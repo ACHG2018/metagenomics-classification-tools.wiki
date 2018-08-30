@@ -44,24 +44,25 @@ The result of the `/classify_metagenome.sh` is a raw file which needs to be furt
 # Results
 
 * The raw result file test_results.txt as well as abundance estimation file test_abundance.txt is in the folder CLARK_Results.
-   * These are the results for the test hello_world .fasta files.
+   * These are the results for the test `hello_world.fasta` files.
 
 * The drawback of this tool is that it assigns reads to taxonomic IDs and does not distinguish between different files in the reference database (with reference for the same species, possibly a different strain). 
 
-* One solution is to run CLARK to classify reads into species and further processing can be done to distinguish between different reference files of the same species.
+* One solution is to run CLARK to classify reads into species
+   * Further processing can be done to distinguish between different reference files of the same species.
 
 ## Performance
 
-* This result is based on the _ARGOS_Reference_Genome_Quantification.xlxs_ result file for the hello_world test reads.
+* This result is based on the _ARGOS_Reference_Genome_Quantification.xlxs_ result file for the `hello_world test reads`.
 
-* Reference CR_471, belonging to _Francisella tularensis_ should account for **0.3313333333** of the test sample.
-   * Abundance estimated by CLARK for is _Francisella tularensis_ **0.333111**
+* Reference `CR_471`, belonging to _Francisella tularensis_ should account for **0.3313333333** of the test sample.
+   * Abundance estimated by CLARK for _Francisella tularensis_ is **0.333111**
 
-* Reference CR_496, belonging to _Staphylococcus aureus_ should account for **0.3266666667** of the test sample.
-   * Abundance estimated by CLARK for is _Staphylococcus aureus_ **0.332667**
+* Reference `CR_496`, belonging to _Staphylococcus aureus_ should account for **0.3266666667** of the test sample.
+   * Abundance estimated by CLARK for _Staphylococcus aureus_ is **0.332667**
 
 * The remaining species identified by CLARK is _Zika virus_ -- **0.333333** abundance.
-   * Zika virus accounts for the rest of the results in the quantification output file. However, it is split between different CR references, this shows the discussed shortcoming of the CLARK classification.
+   * `Zika virus` accounts for the rest of the results in the quantification output file. However, it is split between different CR references, this shows the mentioned shortcoming of the CLARK classification.
 
 * 4 (0.0013%) Reads were not classified by CLARK.
 
