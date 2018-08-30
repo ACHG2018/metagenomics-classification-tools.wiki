@@ -1,5 +1,7 @@
 # CLARK
 
+This page contains instructions for installation and run of CLARK. Scroll down to see the [result on the test input](https://github.com/ACHG2018/metagenomics-classification-tools/wiki/CLARK/_edit#results).
+
 ## Installation
 
     wget http://clark.cs.ucr.edu/Download/CLARKV1.2.5.tar.gz
@@ -25,3 +27,42 @@ To skip the accession lookup step, lines **129-132** in `make_metadata.sh` file 
 Create the custom dabase
 
 `./set_targets.sh DIR_DB custom`
+
+## Run 
+
+./classify_metagenome.sh -P Hello_World_R1.fa Hello_World_R2.fa -R test_results.txt --light
+
+* _-P_ option stands for paired end input
+* _--light_ Is necessary for runs on a local machine, without this option, program fails with an allocation error on machines with insuficcient RAM
+
+## Result Analysis 
+
+The result of the `/classify_metagenome.sh` is a raw file which needs to be further processed.
+
+`./estimate_abundance.sh -F test_samples.txt.csv -D DIR_DB > test_abundance.txt`
+
+# Results
+
+* The raw result file test_results.txt as well as abundance estimation file test_abundance.txt is in the folder CLARK_Results.
+   * These are the results for the test hello_world .fasta files.
+
+* The drawback of this tool is that it assigns reads to taxonomic IDs and does not distinguish between different files in the reference database (with reference for the same species, possibly a different strain). 
+
+* One solution is to run CLARK to classify reads into species and further processing can be done to distinguish between different reference files of the same species.
+
+## Performance
+
+* This result is based on the _ARGOS_Reference_Genome_Quantification.xlxs_ result file for the hello_world test reads.
+
+* Reference CR_471, belonging to _Francisella tularensis_ should account for **0.3313333333** of the test sample.
+   * Abundance estimated by CLARK for is _Francisella tularensis_ **0.333111**
+
+* Reference CR_496, belonging to _Staphylococcus aureus_ should account for **0.3266666667** of the test sample.
+   * Abundance estimated by CLARK for is _Staphylococcus aureus_ **0.332667**
+
+* The remaining species identified by CLARK is _Zika virus_ -- **0.333333** abundance.
+   * Zika virus accounts for the rest of the results in the quantification output file. However, it is split between different CR references, this shows the discussed shortcoming of the CLARK classification.
+
+* 4 (0.0013%) Reads were not classified by CLARK.
+
+
