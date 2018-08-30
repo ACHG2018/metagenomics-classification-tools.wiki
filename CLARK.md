@@ -53,7 +53,7 @@ The result of the `/classify_metagenome.sh` is a raw file which needs to be furt
 
 ## Performance
 
-* This result is based on the _ARGOS_Reference_Genome_Quantification.xlxs_ result file for the `hello_world test reads`.
+* This result is based on the _ARGOS_Reference_Genome_Quantification.xlxs_ result file for the `hello_world.fasta`  test reads.
 
 * Reference `CR_471`, belonging to _Francisella tularensis_ should account for **0.3313333333** of the test sample.
    * Abundance estimated by CLARK for _Francisella tularensis_ is **0.33333**, **1000** reads
