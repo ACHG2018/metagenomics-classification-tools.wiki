@@ -1,6 +1,6 @@
 # CLARK
 
-This page contains instructions for installation and run of CLARK. Scroll down to see the [result on the test input](https://github.com/ACHG2018/metagenomics-classification-tools/wiki/CLARK/_edit#results).
+This page contains instructions for installation and run of CLARK. Scroll down to see the [result on the test input](https://github.com/ACHG2018/metagenomics-classification-tools/wiki/CLARK#results).
 
 ## Installation
 
