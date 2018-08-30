@@ -39,7 +39,7 @@ Create the custom dabase
 
 The result of the `/classify_metagenome.sh` is a raw file which needs to be further processed.
 
-`./estimate_abundance.sh -F test_samples.txt.csv -D DIR_DB > test_abundance.txt`
+`./estimate_abundance.sh -F test_results.txt.csv -D DIR_DB > test_abundance.txt`
 
 # Results
 
@@ -56,14 +56,14 @@ The result of the `/classify_metagenome.sh` is a raw file which needs to be furt
 * This result is based on the _ARGOS_Reference_Genome_Quantification.xlxs_ result file for the `hello_world test reads`.
 
 * Reference `CR_471`, belonging to _Francisella tularensis_ should account for **0.3313333333** of the test sample.
-   * Abundance estimated by CLARK for _Francisella tularensis_ is **0.333111**
+   * Abundance estimated by CLARK for _Francisella tularensis_ is **0.33333**, **1000** reads
 
 * Reference `CR_496`, belonging to _Staphylococcus aureus_ should account for **0.3266666667** of the test sample.
-   * Abundance estimated by CLARK for _Staphylococcus aureus_ is **0.332667**
+   * Abundance estimated by CLARK for _Staphylococcus aureus_ is **0.3333**, **999** reads.
 
-* The remaining species identified by CLARK is _Zika virus_ -- **0.333333** abundance.
+* The remaining species identified by CLARK is _Zika virus_ -- **0.33333** abundance, **1000** reads.
    * `Zika virus` accounts for the rest of the results in the quantification output file. However, it is split between different CR references, this shows the mentioned shortcoming of the CLARK classification.
 
-* 4 (0.0013%) Reads were not classified by CLARK.
+* 1 (0.0003%) read was not classified by CLARK.
 
 
