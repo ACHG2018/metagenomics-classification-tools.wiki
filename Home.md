@@ -7,7 +7,7 @@
 | [SURPI](http://chiulab.ucsf.edu/surpi/) | [surpi-paper](https://genome.cshlp.org/content/early/2014/05/16/gr.171934.113.full.pdf+html) | [surpi-code](https://github.com/chiulab/surpi)|[surpi-turial](http://chiulab.ucsf.edu/surpi/documentation/How_to_run_SURPI.pdf)| - | |
 | [MetaPhlAn2](http://huttenhower.sph.harvard.edu/metaphlan2) | [MetaPhlAn-paper](https://www.nature.com/articles/nmeth.2066) | [MetaPhlAn-code](https://bitbucket.org/biobakery/metaphlan2)|[MetaPhlAn-turial](https://bitbucket.org/biobakery/biobakery/wiki/metaphlan2)| - |Juichang Lu |
 | [PaPrBaG]() | [PaPrBaG-paper](https://www.nature.com/articles/srep39194) | [PaPrBaG-code](https://github.com/crarlus/data4paprbag)||-|Vasanta | |
-| [Phylosift]() | | ||-|Juichang Lu | |
+| [Phylosift]() | | ||-|Yihao Ou | |
 | Tool_benchmark | [review_paper](https://www.frontiersin.org/articles/10.3389/fmicb.2018.00749/full) | [Not_a_tool]()| [Review_results](https://compare.cbs.dtu.dk/inventory#pipeline)|  |Qinwei|
 | [MetLab](https://github.com/norling/metlab) | [MetLab-paper](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0160334) | [MetLab-code](https://github.com/norling/metlab) | [MetLab-tutorial](https://github.com/norling/metlab/blob/master/INSTALL.md)| |Qinwei|
 
