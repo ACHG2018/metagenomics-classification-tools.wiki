@@ -69,4 +69,24 @@ The result of the `/classify_metagenome.sh` is a raw file which needs to be furt
 
 * 1 (0.0003%) read was not classified by CLARK.
 
+# Run With Unique Taxonomy IDs
 
+First, delete the existing database indices
+
+`./resetCustomDB.sh`
+
+Create a new taxonomic id file with a unique id for each database entry. Note the use of the version sort for easier result interpretation.
+
+`paste <(ls DIR_DB/Custom/*.fasta | sort -V) <(grep -P "CR_[0-9]+_Contig_0" refGenomeTaxMapping.tsv | sort -V | cut -f1) <(seq $(ls DIR_DB/Custom/*.fasta | wc -l )) > DIR_DB/.custom.fileToAccssnTaxID`
+
+Also create custom hierarchy file, there is no point to build it for arbitrary tax IDs. To skip the lookup, **lines 129-136 need to be commented out** in the `make_metada.sh` script.
+
+    yes "UNKNOWN" | head -n $(wc -l DIR_DB/.custom.fileToAccssnTaxID | cut -f1 -d" ") > unknown
+    paste <(cut -f1,3 DIR_DB/.custom.fileToAccssnTaxID) <(cut -f3 DIR_DB/.custom.fileToAccssnTaxID) unknown unknown unknown unknown > DIR_DB/.custom.fileToTaxIDs
+    rm unknown
+
+Create an updated custom database
+
+`./set_targets.sh DIR_DB custom`
+
+The rest of the CLARK run is the same.
