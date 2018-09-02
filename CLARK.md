@@ -100,4 +100,22 @@ Clark Run
 
 Process the raw result. The built in `estimate_abundance.sh` script cannot be used because we are using arbitrary taxonomic ids.
 
-`cat unique_results.txt.csv | cut -f3 -d, | sort | uniq -c  | sort -k1,1nr`
+```bash
+tail -n+2 unique_results.txt.csv | cut -f3 -d, | sort | uniq -c  | sort -k1,1nr | tr -s " " | tr " " "\t"  | cut -f2- > cnts.tsv
+grep -P "CR_[0-9]+_Contig_0" refGenomeTaxMapping.tsv | cut -f2,4 -d_ | cut -f 1,3 | sed "s/_0//" > taxMapping
+join -1 2 -2 1 <(sort -k2,2 cnts.tsv) <(sort -k1,1 taxMapping) | sort -k2,2nr | awk 'BEGIN{print "Count Reference Species"} {a=$2; $2=$1; $1=a; print}' | sed "s/\ /\t/" | sed "s/\ /\t/" > unique_abundance.tsv
+```
+
+## Result Analysis
+
+* The raw (per read) result can be found in the file [unique_results.txt.csv](https://github.com/ACHG2018/metagenomics-classification-tools/blob/master/CLARK/unique_results.txt.csv), the processed result with counts per reference is saved in the [unique_abundance.tsv](https://github.com/ACHG2018/metagenomics-classification-tools/blob/master/CLARK/unique_abundance.tsv) file.
+
+* It can be seen from the results that CLARK is hitting the right species but not really the right reference file. For example, _Staphylococcus aureus_ should be mapped to a single reference file but it is assigned to 56 different ones.
+
+# Proposed Wokflow
+
+Based on the results (finding correct species but not the specific reference file), I propose the following pipeline:
+
+1. Use CLARK to assign reads to species.
+2. _De novo_ assemble these reads into contigs
+3. BLAST the contigs against reference files of the same species
