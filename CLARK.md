@@ -94,4 +94,10 @@ Create an updated custom database
 
 `./set_targets.sh DIR_DB custom`
 
-The rest of the CLARK run is the same.
+Clark Run
+
+`./classify_metagenome.sh -P Hello_World_R1.fa Hello_World_R2.fa -R unique_results.txt --light`
+
+Process the raw result. The built in `estimate_abundance.sh` script cannot be used because we are using arbitrary taxonomic ids.
+
+`cat unique_results.txt.csv | cut -f3 -d, | sort | uniq -c  | sort -k1,1nr`
