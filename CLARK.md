@@ -73,8 +73,9 @@ The result of the `/classify_metagenome.sh` is a raw file which needs to be furt
 # Run With Unique Taxonomy IDs
 
 First, delete the existing database indices
-
-`./resetCustomDB.sh`
+```bash
+./resetCustomDB.sh
+```
 
 Create a new taxonomic id file with a unique id for each database entry.
 
@@ -92,11 +93,15 @@ rm unknown
 
 Create an updated custom database
 
-`./set_targets.sh DIR_DB custom`
+```bash
+./set_targets.sh DIR_DB custom
+```
 
 Clark Run
 
-`./classify_metagenome.sh -P Hello_World_R1.fa Hello_World_R2.fa -R unique_results.txt --light`
+```bash
+./classify_metagenome.sh -P Hello_World_R1.fa Hello_World_R2.fa -R unique_results.txt --light
+```
 
 Process the raw result. The built in `estimate_abundance.sh` script cannot be used because we are using arbitrary taxonomic ids.
 
