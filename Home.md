@@ -11,7 +11,7 @@
 | Tool_benchmark | [review_paper](https://www.frontiersin.org/articles/10.3389/fmicb.2018.00749/full) | [Not_a_tool]()| [Review_results](https://compare.cbs.dtu.dk/inventory#pipeline)|  |Qinwei|
 | [MetLab](https://github.com/norling/metlab) | [MetLab-paper](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0160334) | [MetLab-code](https://github.com/norling/metlab) | [MetLab-tutorial](https://github.com/norling/metlab/blob/master/INSTALL.md)| |Qinwei|
 |[MetaSPAdes](http://cab.spbu.ru/software/spades/) |[MetaSPAdes-paper](https://www.ncbi.nlm.nih.gov/pubmed/28298430) |[MetaSPAdes-code](https://github.com/ablab/spades/tree/spades_3.12.0/assembler) | - | - | [Vishnu](https://github.com/VishnuRaghuram) |
-
+|[bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/manual.shtml) |bowtie2-paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3322381/) |- | - | - | Vasanta |
 ## Retrieving NCBI taxonomy IDs
 ### Setup
 1. Download pre-formatted DB for nt (nt.*tar.gz) from [NCBI](ftp://ftp.ncbi.nlm.nih.gov/blast/db/).
