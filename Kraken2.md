@@ -1,10 +1,22 @@
+# Installation
+
+Please check [system requirements](http://ccb.jhu.edu/software/kraken/MANUAL.html#system-requirements) before the installation.
+
+Official installation instruction can be found [here](http://ccb.jhu.edu/software/kraken/MANUAL.html#installation).
+
+## Custom Database
+
+Once Kraken2 is installed, custom database will need to be created to accommodate our needs.
+
+-- Instruction to be updated --
+
+For now, refer to official documentation [here](http://ccb.jhu.edu/software/kraken/MANUAL.html#custom-databases).
+
 # Results
 
-## Initial Run (TBA)
+## Run #1
 
--- Coming soon --
-
-## Issues with creating custom DB from .fasta files
+### Issues with creating custom DB from .fasta files
 
 Creation of custom DB for Kraken2 consists of 3 steps:
 
@@ -12,7 +24,7 @@ Creation of custom DB for Kraken2 consists of 3 steps:
 2. Install reference library (.fasta files from ChallengeRefGenomes.tar.gz in our case)
 3. Build database using `kraken2-build` command
 
-### Problem Encountered
+#### Problem Encountered
 
 In order to add .fasta files to the database, following requirements from the manual must be met:
 
@@ -26,4 +38,8 @@ The headers in the .fasta files from ChallengeRefGenomes.tar.gz look similar to:
 Attempting to add them without the taxonomy ID using 'kraken2-build --add-to-library CR_9.fasta --db test' throws an error:
 
 `scan_fasta_file.pl: unable to determine taxonomy ID for sequence CR_9.fasta`
+
+## Run #2
+
+Using BLAST, we first retrieve taxonomy IDs of the contigs residing within the multi-FASTA files and annotate the headers of the contigs accordingly. This is done to avoid problems encountered during [Run #1](https://github.com/ACHG2018/metagenomics-classification-tools/wiki/Kraken2/#run-1)
 
