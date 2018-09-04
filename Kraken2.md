@@ -77,4 +77,5 @@ Detailed info about output format [here](http://ccb.jhu.edu/software/kraken/MANU
 There is only one unclassified Example.# from kraken output (1/3000). The number of bacteria (1857) and the number of viruses (1000) do not seem to add up logically.
 
 -- **Q:** Do these numbers from sample report output represent something else?
+
 -- **A:** 137 of the contigs belong to "root", 5 to "cellular organisms".
