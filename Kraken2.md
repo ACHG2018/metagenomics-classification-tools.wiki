@@ -41,5 +41,26 @@ Attempting to add them without the taxonomy ID using 'kraken2-build --add-to-lib
 
 ## Run #2
 
-Using BLAST, we first retrieve taxonomy IDs of the contigs residing within the multi-FASTA files and annotate the headers of the contigs accordingly. This is done to avoid problems encountered during [Run #1](https://github.com/ACHG2018/metagenomics-classification-tools/wiki/Kraken2/#run-1)
+Using BLAST, we first retrieve taxonomy IDs of the contigs residing within the multi-FASTA files and annotate the headers of the contigs accordingly. This is done to avoid problems encountered during [Run #1](https://github.com/ACHG2018/metagenomics-classification-tools/wiki/Kraken2/#run-1).
 
+-- Add scripts and other reference files used --
+
+Command used:
+
+> Option details:
+>
+> --report FILENAME: Print a report with aggregrate counts/clade to file
+>
+> --paired: The filenames provided have paired-end reads
+>
+> --use-names: Print scientific names instead of just taxids
+
+`kraken2 --paired Hello_World_R1.fa Hello_World_R2.fa --db kraken_db --report Hello_World_test_sample_result.txt --use-names --output Hello_World_test_result.txt`
+
+### Standard Output
+
+Detailed info about output format [here](http://ccb.jhu.edu/software/kraken/MANUAL.html#standard-kraken-output-format).
+
+### Sample Report Output
+
+Detailed info about output format [here](http://ccb.jhu.edu/software/kraken/MANUAL.html#sample-report-output-format).
