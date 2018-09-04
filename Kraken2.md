@@ -4,6 +4,9 @@ Please check [system requirements](http://ccb.jhu.edu/software/kraken/MANUAL.htm
 
 Official installation instruction can be found [here](http://ccb.jhu.edu/software/kraken/MANUAL.html#installation).
 
+Other required installs:
+* [Bracken](https://github.com/jenniferlu717/Bracken) - computes the abundance of species in DNA sequences
+
 ## Custom Database
 
 Once Kraken2 is installed, custom database will need to be created to accommodate our needs.
@@ -49,18 +52,28 @@ Command used:
 
 > Option details:
 >
-> --report FILENAME: Print a report with aggregrate counts/clade to file
->
-> --paired: The filenames provided have paired-end reads
->
-> --use-names: Print scientific names instead of just taxids
+> * --report FILENAME: Print a report with aggregrate counts/clade to file
+> * --paired: The filenames provided have paired-end reads
+> * --use-names: Print scientific names instead of just taxids
 
 `kraken2 --paired Hello_World_R1.fa Hello_World_R2.fa --db kraken_db --report Hello_World_test_sample_result.txt --use-names --output Hello_World_test_result.txt`
 
 ### Standard Output
 
 Detailed info about output format [here](http://ccb.jhu.edu/software/kraken/MANUAL.html#standard-kraken-output-format).
+* [Raw output](https://github.com/ACHG2018/metagenomics-classification-tools/blob/dongjo/Kraken2/Hello_World_test_result.txt)
+
+-- **Q:** How is representative taxonomy ID determined when there are _k_-mers belonging to more than one taxonomy IDs?
+
+> C	Example.2	Francisella tularensis subsp. holarctica **(taxid 119857)**	151|151	**263:4 119857:3 A:35 263:23 119857:30 263:22 |:| 263:117**
+
+-- **A:** Majority rule doesn't seem to apply to the example above as there are more _k_-mers belonging to taxonomy ID 263.
 
 ### Sample Report Output
 
 Detailed info about output format [here](http://ccb.jhu.edu/software/kraken/MANUAL.html#sample-report-output-format).
+* [Raw output](https://github.com/ACHG2018/metagenomics-classification-tools/blob/dongjo/Kraken2/Hello_World_test_sample_result.txt)
+
+There is only one unclassified Example.# from kraken output (1/3000). The number of bacteria (1857) and the number of viruses (1000) do not seem to add up logically.
+
+-- **Q:** Do these numbers from sample report output represent something else?
