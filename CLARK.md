@@ -20,7 +20,6 @@ Copy the reference files into the database folder
 
 Manually create taxonomic id to file mapping. This is normally done automatically by the tool from NCBI sequence ids. However, we directly determined taxonomic ids (without saving NCBI taxonomic ids), therefore this "hack" needs to be done.
 
-To skip the accession lookup step, lines **129-132** in `make_metadata.sh` file need to be commented out. **This ugly hack will be fixed if CLARK proves to be a useful tool.**
 ```bash
 paste <(ls DIR_DB/Custom/*.fasta) <(grep -P "CR_[0-9]+_Contig_0" refGenomeTaxMapping.tsv | sort | cut -f1,2) > DIR_DB/.custom.fileToAccssnTaxID
 ```
@@ -83,7 +82,7 @@ Create a new taxonomic id file with a unique id for each database entry.
 paste <(ls DIR_DB/Custom/*.fasta | sort -V) <(grep -P "CR_[0-9]+_Contig_0" refGenomeTaxMapping.tsv | sort -V | cut -f1) <(ls DIR_DB/Custom/*.fasta | sort -V | cut -f 3 -d_ | cut -f1 -d.) > DIR_DB/.custom.fileToAccssnTaxID
 ```
 
-Also create custom hierarchy file, there is no point to build it for arbitrary tax IDs. To skip the lookup, **lines 129-136 need to be commented out** in the `make_metada.sh` script.
+Also create custom hierarchy file, there is no point to build it for arbitrary tax IDs.
 
 ```bash
 yes "UNKNOWN" | head -n $(wc -l DIR_DB/.custom.fileToAccssnTaxID | cut -f1 -d" ") > unknown
