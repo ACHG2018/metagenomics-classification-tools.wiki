@@ -6,20 +6,22 @@ The scripts for blast:
 
 `sudo apt-get install fastx-toolkit`
 
-cd <reference_folder> 
+## put all reference files into one single file and build a database
+`cd <reference_folder> `
 
-cat *.fasta > precisionFDA.fasta
+`cat *.fasta > precisionFDA.fasta`
 
-makeblastdb -in precisionFDA.fasta -dbtype nucl
+`makeblastdb -in precisionFDA.fasta -dbtype nucl`
 
-cd <Challenge_data_folder>
+## Blast the challenge data against the reference 
+`cd <Challenge_data_folder>`
 
-cp <reference_folder>/precisionFDA* ./
+`cp <reference_folder>/precisionFDA* ./`
 
-ls *R{1,2}.fastq | xargs -n1 sh -c 'fastx_clipper -Q33 -l 1 -i $0 -o ./tmp_folder/$0.filtered'
+`ls *R{1,2}.fastq | xargs -n1 sh -c 'fastx_clipper -Q33 -l 1 -i $0 -o ./tmp_folder/$0.filtered'`
 
-ls ./tmp_folder/*.filtered | xargs -n1 sh -c 'seqtk seq -a $0 > $0.fa'
+`ls ./tmp_folder/*.filtered | xargs -n1 sh -c 'seqtk seq -a $0 > $0.fa'`
 
-ls ./tmp_folder/*.fa | xargs -n1 sh -c 'time blastn -db precisionFDA.fasta -query $0 -max_target_seqs 1 -max_hsps 1 -outfmt 6 -out $.output'
+`ls ./tmp_folder/*.fa | xargs -n1 sh -c 'time blastn -db precisionFDA.fasta -query $0 -max_target_seqs 1 -max_hsps 1 -outfmt 6 -out $.output'`
 
-rename 's/.fastq.filtered//' ./tmp_folder/*.output
+`rename 's/.fastq.filtered//' ./tmp_folder/*.output`
