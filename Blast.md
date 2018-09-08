@@ -16,7 +16,8 @@ The scripts for blast:
 ## Blast the challenge data against the reference 
 `cd <Challenge_data_folder>`
 
-`cp <reference_folder>/precisionFDA* ./`
+`cp <reference_folder>/precisionFDA* ./` 
+alternatively: `mv <reference_folder>/precisionFDA* ./`
 
 `ls *R{1,2}.fastq | xargs -n1 sh -c 'fastx_clipper -Q33 -l 1 -i $0 -o ./tmp_folder/$0.filtered'`
 
