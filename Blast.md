@@ -1,14 +1,25 @@
-The scripts for blast.
+The scripts for blast: 
 
 sudo apt install ncbi-blast+
+
 sudo apt-get install seqtk
+
 sudo apt-get install fastx-toolkit
+
 cd <reference_folder> 
+
 cat *.fasta > precisionFDA.fasta
+
 makeblastdb -in precisionFDA.fasta -dbtype nucl
+
 cd <Challenge_data_folder>
+
 cp <reference_folder>/precisionFDA* ./
+
 ls *R{1,2}.fastq | xargs -n1 sh -c 'fastx_clipper -Q33 -l 1 -i $0 -o ./tmp_folder/$0.filtered'
+
 ls ./tmp_folder/*.filtered | xargs -n1 sh -c 'seqtk seq -a $0 > $0.fa'
+
 ls ./tmp_folder/*.fa | xargs -n1 sh -c 'time blastn -db precisionFDA.fasta -query $0 -max_target_seqs 1 -max_hsps 1 -outfmt 6 -out $.output'
+
 rename 's/.fastq.filtered//' ./tmp_folder/*.output
