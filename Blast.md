@@ -1,10 +1,8 @@
 The scripts for blast: 
-
-sudo apt install ncbi-blast+
-
-sudo apt-get install seqtk
-
-sudo apt-get install fastx-toolkit
+## Installation
+`sudo apt install ncbi-blast+`
+`sudo apt-get install seqtk`
+`sudo apt-get install fastx-toolkit`
 
 cd <reference_folder> 
 
