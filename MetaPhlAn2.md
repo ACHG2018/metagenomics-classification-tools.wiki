@@ -39,21 +39,21 @@ To perform a test run, run the following command:
 
 The result is shown below
 
-`
-k__Bacteria	100.0
-k__Bacteria|p__Firmicutes	100.0
-k__Bacteria|p__Firmicutes|c__Clostridia	100.0
-k__Bacteria|p__Firmicutes|c__Clostridia|o__Clostridiales	100.0
-k__Bacteria|p__Firmicutes|c__Clostridia|o__Clostridiales|f__Eubacteriaceae	100.0
-k__Bacteria|p__Firmicutes|c__Clostridia|o__Clostridiales|f__Eubacteriaceae|g__Eubacterium	100.0
-k__Bacteria|p__Firmicutes|c__Clostridia|o__Clostridiales|f__Eubacteriaceae|g__Eubacterium|s__Eubacterium_siraeum	100.0
-k__Bacteria|p__Firmicutes|c__Clostridia|o__Clostridiales|f__Eubacteriaceae|g__Eubacterium|s__Eubacterium_siraeum|t__Eubacterium_siraeum_unclassified	100.0
-`
+
+    k__Bacteria	100.0
+    k__Bacteria|p__Firmicutes	100.0
+    k__Bacteria|p__Firmicutes|c__Clostridia	100.0
+    k__Bacteria|p__Firmicutes|c__Clostridia|o__Clostridiales	100.0
+    k__Bacteria|p__Firmicutes|c__Clostridia|o__Clostridiales|f__Eubacteriaceae	100.0
+    k__Bacteria|p__Firmicutes|c__Clostridia|o__Clostridiales|f__Eubacteriaceae|g__Eubacterium	100.0
+    k__Bacteria|p__Firmicutes|c__Clostridia|o__Clostridiales|f__Eubacteriaceae|g__Eubacterium|s__Eubacterium_siraeum	100.0
+    k__Bacteria|p__Firmicutes|c__Clostridia|o__Clostridiales|f__Eubacteriaceae|g__Eubacterium|s__Eubacterium_siraeum|t__Eubacterium_siraeum_unclassified	100.0
+
 
 Where the profile of the test sequence was aligned with database. The structure of the database was followed by basic taxonomy structure:
 
 
-`Kingdom -> Phylum -> Class -> Order -> Family -> Genus -> Species`
+    Kingdom -> Phylum -> Class -> Order -> Family -> Genus -> Species
 
 In the official database, each layer of the taxonomy has its own sequence for reference. This tool does not fit our need as we don't have detailed information on the species' taxonomy.
 
