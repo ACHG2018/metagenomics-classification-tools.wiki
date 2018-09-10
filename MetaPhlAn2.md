@@ -55,6 +55,6 @@ Where the profile of the test sequence was aligned with database. The structure 
 
     Kingdom -> Phylum -> Class -> Order -> Family -> Genus -> Species
 
-In the official database, each layer of the taxonomy has its own sequence for reference. This tool does not fit our need as we don't have detailed information on the species' taxonomy.
+In the official database, each layer of the taxonomy has its own sequence for reference. To construct a customized database, we will need sequence information on each level of taxonomy. At this point, this might not be a cost-efficient task; therefore, this tool does not fit our need.
 
 The program also have a lot of utilities to visualize data using heatmap and taxonomy mapping. However, we do not need such extensive visualization for our project
