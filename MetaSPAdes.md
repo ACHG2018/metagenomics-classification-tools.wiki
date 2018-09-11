@@ -11,4 +11,4 @@
 
 ## Results for Hello_World dataset
 
-Will upload the results once I figure out how to attach .zip files.
+[scaffolds.fasta] (https://github.com/ACHG2018/metagenomics-classification-tools/blob/master/scaffolds.fasta)
