@@ -39,16 +39,16 @@ $ samtools sort C16_human_out.bam –o human.sorted.bam
 Get the unmapped reads:
 
 ```
-$ samtools view –f4 C16_human.sorted.bam –h > C16_human.unmapped.sam
+$ samtools view –f 12 -F 256 C16_human.sorted.bam > C16_human.unmapped.bam
 ```
-Convert sam to bam
+Sorting the file to get the paired reads next to each other
 
 ```
-$ samtools view -S -b C16_human.unmapped.sam > C16_human.unmapped.bam
+$ samtools sort -n C16_human_bothendsunmapped.bam -o C16_human_bothendsunmapped_sorted.bam
 ```
 
 Convert bam to fastq
 
 ```
-$ samtools fastq C16_human.unmapped.bam > C16_human.unmapped.fastq
+$ bedtools bamtofastq -i C16_human_bothendsunmapped_sorted.bam -fq C16_human_unmapped_read1.fastq -fq2 C16_human_unmapped_read2.fastq
 ```
