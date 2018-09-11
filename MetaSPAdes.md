@@ -11,4 +11,4 @@
 
 ## Results for Hello_World dataset
 
-[scaffolds.fasta] (https://github.com/ACHG2018/metagenomics-classification-tools/blob/master/scaffolds.fasta)
+[scaffolds.fasta](https://github.com/ACHG2018/metagenomics-classification-tools/blob/master/scaffolds.fasta)
