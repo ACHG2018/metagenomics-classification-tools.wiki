@@ -21,25 +21,25 @@ $ bowtie2-build humangenome.fasta index.fasta
 Map the challenge files to the index file:
 
 ```
-$ bowtie2 –x index -1 C16_R1.fastq -2 C16_R2.fastq –S human_out.sam
+$ bowtie2 –x index -1 C16_R1.fastq -2 C16_R2.fastq –S C16_human_out.sam
 ```
 
 Convert sam to bam:
 
 ```
-$ samtools view –S –b human_out.sam > human_out.bam 
+$ samtools view –S –b C16_human_out.sam > C16_human_out.bam 
 ```
 
 Sorting the bam file:
 
 ```
-$ samtools sort human_out.bam –o human.sorted.bam 
+$ samtools sort C16_human_out.bam –o human.sorted.bam 
 ```
 
 Get the unmapped reads:
 
 ```
-$ samtools view –f4 human.sorted.bam –h > C16_human.unmapped.sam
+$ samtools view –f4 C16_human.sorted.bam –h > C16_human.unmapped.sam
 ```
 Convert sam to bam
 
