@@ -28,5 +28,5 @@ alternatively: `mv <reference_folder>/precisionFDA* ./`
 `rename 's/.fastq.filtered//' ./tmp_folder/*.output`
 
 ## Checking result
-`grep "CR_[0-9]*" <resulting_output_file> | cut -f 2 | cut -d '|' -f 3 | sort | uniq -c`
+`grep "CR_[0-9]*" <output_file_to_lookat> | cut -f 2 | cut -d '|' -f 3 | sort | uniq -c`
 
