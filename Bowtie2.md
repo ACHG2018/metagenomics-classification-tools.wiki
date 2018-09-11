@@ -50,5 +50,5 @@ $ samtools view -S -b C16_human.unmapped.sam > C16_human.unmapped.bam
 Convert bam to fastq
 
 ```
-$ samtools fastq C16_human.unmapped.bam > C16_human.unmapped.fast
+$ samtools fastq C16_human.unmapped.bam > C16_human.unmapped.fastq
 ```
