@@ -47,7 +47,7 @@ Sorting the file to get the paired reads next to each other
 $ samtools sort -n C16_human_bothendsunmapped.bam -o C16_human_bothendsunmapped_sorted.bam
 ```
 
-Convert bam to fastq
+Splitting paired end reads and converting bam to fastq
 
 ```
 $ bedtools bamtofastq -i C16_human_bothendsunmapped_sorted.bam -fq C16_human_unmapped_read1.fastq -fq2 C16_human_unmapped_read2.fastq
