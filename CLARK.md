@@ -123,3 +123,27 @@ Based on the results (finding correct species but not the specific reference fil
 1. Use CLARK to assign reads to species.
 2. _De novo_ assemble these reads into contigs
 3. BLAST the contigs against reference files of the same species
+
+# Run For all Samples
+
+To run all samples on `gpuvannberg` server, following commands were executed:
+
+Rename inputs so they end end with `.fastq`
+```bash
+cd /data2/users/tbruna3/inputs
+seq -w 10 | xargs -I {} bash -c "mv C{}_R1.fq C{}_R1.fastq"
+seq -w 10 | xargs -I {} bash -c "mv C{}_R2.fq C{}_R2.fastq"
+```
+
+Execute the `runAll` script.
+```bash
+cd /data2/users/tbruna3/metagenomics-classification-tools/CLARK
+nohup runAll.sh > log &
+```
+
+The script runs CLARK sequentially for each input pair:
+```bash
+
+```
+
+
