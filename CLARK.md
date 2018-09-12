@@ -138,12 +138,12 @@ seq -w 10 | xargs -I {} bash -c "mv C{}_R2.fq C{}_R2.fastq"
 Execute the `runAll` script.
 ```bash
 cd /data2/users/tbruna3/metagenomics-classification-tools/CLARK
-nohup runAll.sh > log &
+nohup ./runAll.sh > log &
 ```
 
 The script runs CLARK sequentially for each input pair:
 ```bash
-
+seq -w 21 | xargs -I {} bash -c "./classify.sh ../../inputs/C{}_R1.fastq ../../inputs/C{}_R2.fastq output/C{}"
 ```
 
 
