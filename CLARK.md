@@ -146,4 +146,3 @@ The script runs CLARK sequentially for each input pair:
 seq -w 21 | xargs -I {} bash -c "./classify.sh ../../inputs/C{}_R1.fastq ../../inputs/C{}_R2.fastq output/C{}"
 ```
 
-
