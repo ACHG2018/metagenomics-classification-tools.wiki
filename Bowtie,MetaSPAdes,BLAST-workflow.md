@@ -23,7 +23,7 @@ Use `--threads <n>` option to specify number of threads (n)
 `samtools sort -n C16_bothEndsUnmapped.bam -o C16_bothEndsUnmapped_sorted.bam`
 
 ## Rewriting unmapped bam file as fastq files with each read pair separated
-`bedtools bamtofastq -i C16_bothEndsUnmapped_sorted.bam -fq C16_host_removed_r1.fastq -fq2 C16_host_removed_r2.fastq`
+`bedtools bamtofastq -i C16_bothEndsUnmapped_sorted.bam -fq C16_host_removed_R1.fastq -fq2 C16_host_removed_R2.fastq`
 
 # Metagenome assembly of unmapped reads
 `metaspades.py -1 C16_host_removed_R1.fastq -2 C16_host_removed_R2.fastq --only-assembler -o ./metaspades_output/`
