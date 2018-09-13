@@ -54,3 +54,5 @@ The database directory should include the following files:
     AHG_REF.bwt
     AHG_REF.tax
     AHG_REF.kch
+
+Currently the issue is that the tool can not correctly locate the database and use it for alignment.
