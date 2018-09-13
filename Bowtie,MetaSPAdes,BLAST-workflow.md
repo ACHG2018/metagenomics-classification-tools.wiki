@@ -26,7 +26,11 @@ Use `--threads <n>` option to specify number of threads (n)
 `bedtools bamtofastq -i C16_bothEndsUnmapped_sorted.bam -fq C16_host_removed_r1.fastq -fq2 C16_host_removed_r2.fastq`
 
 # Metagenome assembly of unmapped reads
-`metaspades.py -1 C16_host_removed_R1.fastq -2 C16_host_removed_R2.fastq -t 12 -m 30 --only-assembler -o ./metaspades_output/`
+`metaspades.py -1 C16_host_removed_R1.fastq -2 C16_host_removed_R2.fastq --only-assembler -o ./metaspades_output/`
+
+Use `-t <n>` to specify number of threads. 
+
+Use `-m <n>` to specify amount of RAM. 
 
 # BLAST search against challenge reference database (Qinwei's script)
 `blastn -db precisionFDA.fasta -query ./metaspades_output/scaffolds.fasta -outfmt "6 qseqid sseqid qlen slen length pident evalue bitscore"`
