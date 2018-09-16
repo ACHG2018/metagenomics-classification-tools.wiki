@@ -146,3 +146,16 @@ The script runs CLARK sequentially for each input pair:
 seq -w 21 | xargs -I {} bash -c "./classify.sh ../../inputs/C{}_R1.fastq ../../inputs/C{}_R2.fastq output/C{}"
 ```
 
+# Full Version of CLARK
+
+All described experiments were conducted with a light version of CLARK: CLARK-l. The light version requires lower amounts of RAM - **~2GB** compared to **~100GB** for normal version but this comes at a cost of lower accuracy.
+
+* With access to a machine with sufficient ram, I've been able to run the full CLARK
+* The runs of the full version differ quite significantly
+* For example, the estimated abundances in the first input C01 are:
+   * _Cutibacterium acnes_ abundance is **59.6%**, light CLARK estimated **33.3%**
+   * _Escherichia coli_ abundance is **22.5%**, light CLARK estimated **50.7%**
+
+The new results are in much better agreement with the KRAKEN results -- it is very important to run the full CLARK with large inputs.
+
+
