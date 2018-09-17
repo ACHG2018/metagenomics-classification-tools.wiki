@@ -84,4 +84,5 @@ I changed the line to the following:
 and this problem is fixed.
 
 The command is ran as follows:
+
 `perl MGmapper_PE.pl -i ../data/Challenge_Data_NTC_POS/C16_R1.fastq -j ../data/Challenge_Data_NTC_POS/C16_R2.fastq -c 4 -F 1`
