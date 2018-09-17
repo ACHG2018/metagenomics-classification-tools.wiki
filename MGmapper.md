@@ -82,3 +82,6 @@ I changed the line to the following:
     $cmd = "$prog_readsInCommon -f $fastqF -r $fastqR -I | $prog_bwa mem -t $cores -p dbName -| $prog_samtools view -f1 -f12 -Sb - > $outFile";
 
 and this problem is fixed.
+
+The command is ran as follows:
+`perl MGmapper_PE.pl -i ../data/Challenge_Data_NTC_POS/C16_R1.fastq -j ../data/Challenge_Data_NTC_POS/C16_R2.fastq -c 4 -F 1`
