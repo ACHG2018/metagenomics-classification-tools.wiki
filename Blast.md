@@ -33,3 +33,7 @@ alternatively: `mv <reference_folder>/precisionFDA* ./`
 `cut -f 2,3 refGenomeTaxMapping.tsv | cut -d ' ' -f 1,2 > ./reslut/taxid_sp_ref`
 
 `./counter.pl <result_file> |sort -n -r`
+
+`ls *.result | xargs -n1 sh -c './counter.pl $0 |sort -n -r >$0.stat'`
+
+`rename fq.filtered.fa.output.result.stat stat *.stat`
