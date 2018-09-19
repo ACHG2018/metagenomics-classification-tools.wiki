@@ -28,10 +28,8 @@ alternatively: `mv <reference_folder>/precisionFDA* ./`
 `rename 's/.fastq.filtered//' ./tmp_folder/*.output`
 
 ## Checking result
-`grep "CR_[0-9]*" <output_file_to_check> | cut -f 2 | cut -d '|' -f 3 | sort | uniq -c | sort -n -r`
-
 `ls *.output | xargs -n1 sh -c 'grep "CR_[0-9]*" $0 | cut -f 2 | cut -d \| -f 3 | sort | uniq -c | sort -n -r > ./result/$0.result' `
 
 `cut -f 2,3 refGenomeTaxMapping.tsv | cut -d ' ' -f 1,2 > ./reslut/taxid_sp_ref`
 
-`./counter.pl C02_R1.fq.filtered.fa.output.result |sort -n -r`
+`./counter.pl <result_file> |sort -n -r`
