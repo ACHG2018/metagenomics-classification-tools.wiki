@@ -32,3 +32,5 @@ alternatively: `mv <reference_folder>/precisionFDA* ./`
 
 `ls *.output | xargs -n1 sh -c 'grep "CR_[0-9]*" $0 | cut -f 2 | cut -d \| -f 3 | sort | uniq -c | sort -n -r > ./result/$0.result' `
 
+`cut -f 2,3 refGenomeTaxMapping.tsv | cut -d ' ' -f 1,2 > ./reslut/taxid_sp_ref`
+
