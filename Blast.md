@@ -38,5 +38,6 @@ alternatively: `mv <reference_folder>/precisionFDA* ./`
 
 `rename fq.filtered.fa.output.result.stat stat *.stat`
 
-For merge purpose
+For merge purpose:
+
 `ls *.output | xargs -n1 sh -c 'cut -f 1,2 $0 | sed "s/\//|/g" | cut -d "|" -f 1,4 | sed "s/|/\t/" > ./result_merge_purpose/$0.merge'`
