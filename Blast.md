@@ -41,3 +41,5 @@ alternatively: `mv <reference_folder>/precisionFDA* ./`
 For merge purpose:
 
 `ls *.output | xargs -n1 sh -c 'cut -f 1,2 $0 | sed "s/\//|/g" | cut -d "|" -f 1,4 | sed "s/|/\t/" > ./result_merge_purpose/$0.merge'`
+
+`ls *.output | xargs -n1 sh -c 'cut -f 1,2 $0 | sed "s/|/\t/g" | cut -f 1,4 ' > ./result_merge_purpose/$0.merge` (for C10 to C21)
