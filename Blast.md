@@ -44,6 +44,8 @@ For merge purpose:
 
 `ls *.output | xargs -n1 sh -c 'cut -f 1,2 $0 | sed "s/|/\t/g" | cut -f 1,4 ' > ./result_merge_purpose/$0.merge` (for C10 to C21)
 
+For generating specific format for submission
+
 `ls *.output | xargs -n1 sh -c 'cut -f 2 $0|cut -d "_" -f 1,2| sort | uniq -c | sort -n -r> tmp3/$0.abundence'`
 
 `ls *.abundence | xargs -n1 sh -c './counter3.pl $0 | sort -k1,1V > abundence/$0.count'`
