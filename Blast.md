@@ -46,8 +46,8 @@ For merge purpose:
 
 For generating specific format for submission
 
-`ls *.output | xargs -n1 sh -c 'cut -f 2 $0|cut -d "_" -f 1,2| sort | uniq -c | sort -n -r> tmp3/$0.abundence'`
+`ls *.output | xargs -n1 sh -c 'cut -f 2 $0|cut -d "_" -f 1,2| sort | uniq -c | sort -n -r> tmp3/$0.abundance'`
 
-`ls *.abundence | xargs -n1 sh -c './counter3.pl $0 | sort -k1,1V > abundence/$0.count'`
+`ls *.abundance | xargs -n1 sh -c './counter3.pl $0 | sort -k1,1V > abundance/$0.count'`
 
 `./counter2.pl C01_R1.fq.filtered.fa.output.stat2 | sort -k1,1V`
