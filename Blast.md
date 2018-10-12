@@ -50,4 +50,3 @@ For generating specific format for submission
 
 `ls *.abundance | xargs -n1 sh -c './counter3.pl $0 | sort -k1,1V > abundance/$0.count'`
 
-`./counter2.pl C01_R1.fq.filtered.fa.output.stat2 | sort -k1,1V`
